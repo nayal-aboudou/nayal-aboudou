@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 474" width="880" height="474" role="img" aria-labelledby="t d" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="t">Projects and jobs, 2024 to 2026</title><desc id="d">Effyis: Java and Spring Boot, bank APIs taken to production; PayLogic: Zero Trust access layer for a payment platform; Ali’n: real-time 3D scenes in Unity; REDAL: predictive maintenance in Python; Brain scans: telling patients from controls with 3D CNNs, PyTorch; Opinion Mining: 200,000 election tweets analysed in Python; E-commerce CI/CD: Jenkins, SonarQube, Kubernetes; World Explorer: reading game for dyslexic children, Unity and C#; Microservices: .NET 7, Cassandra and PostgreSQL, Kubernetes; FastBlood: Java EE blood donation app, 2nd prize at SupMTI; FortunAI: savings assistant, 3rd prize at ENSIAS; ARIA: an agent that answers from 65,760 accident reports</desc>
+<line x1="150.0" y1="26" x2="150.0" y2="464" stroke="#30363d"/>
+<text x="156.0" y="20" font-size="13" fill="#9198a1">2024</text>
+<line x1="385.2" y1="26" x2="385.2" y2="464" stroke="#30363d"/>
+<text x="391.2" y="20" font-size="13" fill="#9198a1">2025</text>
+<line x1="620.4" y1="26" x2="620.4" y2="464" stroke="#30363d"/>
+<text x="626.4" y="20" font-size="13" fill="#9198a1">2026</text>
+<line x1="855.6" y1="26" x2="855.6" y2="464" stroke="#30363d"/>
+<text x="0" y="62" font-size="13" fill="#9198a1">Work</text>
+<text x="0" y="90" font-size="14" font-weight="600" fill="#f0f6fc">Effyis</text>
+<rect x="777.2" y="79" width="56.8" height="12" rx="3" fill="#4A86D4"/>
+<text x="769.2" y="90" font-size="13" text-anchor="end" fill="#9198a1" stroke="#0d1117" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Java and Spring Boot, bank APIs taken to production</text>
+<text x="0" y="117" font-size="14" font-weight="600" fill="#f0f6fc">PayLogic</text>
+<rect x="640.0" y="106" width="96.0" height="12" rx="3" fill="#4A86D4"/>
+<text x="632.0" y="117" font-size="13" text-anchor="end" fill="#9198a1" stroke="#0d1117" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Zero Trust access layer for a payment platform</text>
+<text x="0" y="144" font-size="14" font-weight="600" fill="#f0f6fc">Ali’n</text>
+<rect x="502.8" y="133" width="56.8" height="12" rx="3" fill="#4A86D4"/>
+<text x="567.6" y="144" font-size="13" text-anchor="start" fill="#9198a1" stroke="#0d1117" stroke-width="5" stroke-linejoin="round" paint-order="stroke">real-time 3D scenes in Unity</text>
+<text x="0" y="171" font-size="14" font-weight="600" fill="#f0f6fc">REDAL</text>
+<rect x="267.6" y="160" width="37.2" height="12" rx="3" fill="#4A86D4"/>
+<text x="312.8" y="171" font-size="13" text-anchor="start" fill="#9198a1" stroke="#0d1117" stroke-width="5" stroke-linejoin="round" paint-order="stroke">predictive maintenance in Python</text>
+<text x="0" y="204" font-size="13" fill="#9198a1">School and hackathons</text>
+<text x="0" y="232" font-size="14" font-weight="600" fill="#f0f6fc">Brain scans</text>
+<rect x="581.2" y="221" width="56.8" height="12" rx="3" fill="#DD4450"/>
+<text x="573.2" y="232" font-size="13" text-anchor="end" fill="#9198a1" stroke="#0d1117" stroke-width="5" stroke-linejoin="round" paint-order="stroke">telling patients from controls with 3D CNNs, PyTorch</text>
+<text x="0" y="259" font-size="14" font-weight="600" fill="#f0f6fc">Opinion Mining</text>
+<rect x="581.2" y="248" width="17.6" height="12" rx="3" fill="#DD4450"/>
+<text x="573.2" y="259" font-size="13" text-anchor="end" fill="#9198a1" stroke="#0d1117" stroke-width="5" stroke-linejoin="round" paint-order="stroke">200,000 election tweets analysed in Python</text>
+<text x="0" y="286" font-size="14" font-weight="600" fill="#f0f6fc">E-commerce CI/CD</text>
+<rect x="542.0" y="275" width="37.2" height="12" rx="3" fill="#DD4450"/>
+<text x="587.2" y="286" font-size="13" text-anchor="start" fill="#9198a1" stroke="#0d1117" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Jenkins, SonarQube, Kubernetes</text>
+<text x="0" y="313" font-size="14" font-weight="600" fill="#f0f6fc">World Explorer</text>
+<rect x="444.0" y="302" width="37.2" height="12" rx="3" fill="#DD4450"/>
+<text x="489.2" y="313" font-size="13" text-anchor="start" fill="#9198a1" stroke="#0d1117" stroke-width="5" stroke-linejoin="round" paint-order="stroke">reading game for dyslexic children, Unity and C#</text>
+<text x="0" y="340" font-size="14" font-weight="600" fill="#f0f6fc">Microservices</text>
+<rect x="424.4" y="329" width="37.2" height="12" rx="3" fill="#DD4450"/>
+<text x="469.6" y="340" font-size="13" text-anchor="start" fill="#9198a1" stroke="#0d1117" stroke-width="5" stroke-linejoin="round" paint-order="stroke">.NET 7, Cassandra and PostgreSQL, Kubernetes</text>
+<text x="0" y="367" font-size="14" font-weight="600" fill="#f0f6fc">FastBlood</text>
+<rect x="326.4" y="356" width="96.0" height="12" rx="3" fill="#DD4450"/>
+<text x="430.4" y="367" font-size="13" text-anchor="start" fill="#9198a1" stroke="#0d1117" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Java EE blood donation app, 2nd prize at SupMTI</text>
+<text x="0" y="394" font-size="14" font-weight="600" fill="#f0f6fc">FortunAI</text>
+<rect x="169.6" y="383" width="37.2" height="12" rx="3" fill="#DD4450"/>
+<rect x="365.6" y="383" width="17.6" height="12" rx="3" fill="#DD4450"/>
+<text x="391.2" y="394" font-size="13" text-anchor="start" fill="#9198a1" stroke="#0d1117" stroke-width="5" stroke-linejoin="round" paint-order="stroke">savings assistant, 3rd prize at ENSIAS</text>
+<text x="0" y="427" font-size="13" fill="#9198a1">Personal</text>
+<text x="0" y="455" font-size="14" font-weight="600" fill="#f0f6fc">ARIA</text>
+<rect x="836.0" y="444" width="17.6" height="12" rx="3" fill="#B98A10"/>
+<text x="828.0" y="455" font-size="13" text-anchor="end" fill="#9198a1" stroke="#0d1117" stroke-width="5" stroke-linejoin="round" paint-order="stroke">an agent that answers from 65,760 accident reports (in progress)</text>
+</svg>
